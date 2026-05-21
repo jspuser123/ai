@@ -14,3 +14,8 @@ migrate/
 *.pyc
 *.whl
 *.so
+*.pt
+*.bin
+*.jsonl
+*.log
+*.pkl
